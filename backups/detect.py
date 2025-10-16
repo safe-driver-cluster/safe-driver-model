@@ -13,6 +13,9 @@
 # limitations under the License.
 """Main scripts to run face landmarker."""
 
+import utils.http_session
+import utils.transport
+import utils.session
 import argparse
 import sys
 import time
